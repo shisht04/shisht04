@@ -54,7 +54,7 @@ Finishing my two final-year capstones (RiskSage and TripCraft) and looking for s
 Reach me at [shishttiwari00@gmail.com](mailto:shishttiwari00@gmail.com).
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/Fw7uYQNJftcAAAAC/crgif7-cristiano.gif" alt="Ronaldo siuu celebration" width="420">
+  <img src="https://media1.tenor.com/m/0yAvsHZjcBoAAAAC/cr7-football.gif" alt="Ronaldo siuu celebration in Real Madrid kit" width="420">
 </p>
 
 <p align="center"><b>Siuuu.</b></p>
