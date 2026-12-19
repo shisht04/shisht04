@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Shisht Tiwari: security and ML tools, browser games you can play" width="100%">
+</p>
+
 # Hi, I'm Shisht
 
 Final-year IT student at G.L. Bajaj, Greater Noida. I mostly build security and ML tools, and lately a few browser games. I like projects with a link you can click and try, so most of mine have one.
@@ -10,6 +14,17 @@ Final-year IT student at G.L. Bajaj, Greater Noida. I mostly build security and 
 | [RiskSage](https://github.com/shisht04/RiskSage) | Insider threat detection: an ensemble of Isolation Forest, autoencoder and LSTM, with SHAP explanations and a blast-radius view of what a flagged user touched | [Dashboard](https://risksage.vercel.app) |
 | [TacticScope](https://github.com/shisht04/TacticScope) | Football tactical analysis from video: player tracking, team colours, formation estimate. Runs on CPU, no GPU needed | [Live demo](https://tacticscope.streamlit.app/) |
 | [TripCraft](https://github.com/shisht04/TripCraft) | AI travel planner that builds day-wise itineraries with stays, food and transit | [Open](https://web-production-c4dbcd8f.up.railway.app/) |
+
+<p align="center">
+  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-runner.svg" alt="Neon Rush 3D" width="49%"></a>
+  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-stack.svg" alt="Stack Tower 3D" width="49%"></a>
+  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-racer.svg" alt="Turbo Racer" width="49%"></a>
+  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-dash.svg" alt="Neon Dash" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://tacticscope.streamlit.app/"><img src="tacticscope.jpg" alt="TacticScope interface" width="72%"></a>
+</p>
 
 <details>
 <summary><b>Honest notes on the projects above</b></summary>
