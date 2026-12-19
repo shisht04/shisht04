@@ -1,8 +1,12 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Shisht%20Tiwari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=security%20%7C%20ML%20%7C%20browser%20games&descAlignY=58" alt="Shisht Tiwari banner">
+
 <p align="center">
-  <img src="banner.svg" alt="Shisht Tiwari: security and ML tools, browser games you can play" width="100%">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=620&lines=Final-year+IT+student;Security+%2B+ML+tools;Browser+games+you+can+actually+play" alt="Typing intro">
 </p>
 
-# Hi, I'm Shisht
+<img align="right" width="320" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding GIF">
+
+# Hi, I'm Shisht <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Wave">
 
 Final-year IT student at G.L. Bajaj, Greater Noida. I mostly build security and ML tools, and lately a few browser games. I like projects with a link you can click and try, so most of mine have one.
 
@@ -14,17 +18,6 @@ Final-year IT student at G.L. Bajaj, Greater Noida. I mostly build security and 
 | [RiskSage](https://github.com/shisht04/RiskSage) | Insider threat detection: an ensemble of Isolation Forest, autoencoder and LSTM, with SHAP explanations and a blast-radius view of what a flagged user touched | [Dashboard](https://risksage.vercel.app) |
 | [TacticScope](https://github.com/shisht04/TacticScope) | Football tactical analysis from video: player tracking, team colours, formation estimate. Runs on CPU, no GPU needed | [Live demo](https://tacticscope.streamlit.app/) |
 | [TripCraft](https://github.com/shisht04/TripCraft) | AI travel planner that builds day-wise itineraries with stays, food and transit | [Open](https://web-production-c4dbcd8f.up.railway.app/) |
-
-<p align="center">
-  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-runner.svg" alt="Neon Rush 3D" width="49%"></a>
-  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-stack.svg" alt="Stack Tower 3D" width="49%"></a>
-  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-racer.svg" alt="Turbo Racer" width="49%"></a>
-  <a href="https://shisht04.github.io/arcade-lab/"><img src="game-dash.svg" alt="Neon Dash" width="49%"></a>
-</p>
-
-<p align="center">
-  <a href="https://tacticscope.streamlit.app/"><img src="tacticscope.jpg" alt="TacticScope interface" width="72%"></a>
-</p>
 
 <details>
 <summary><b>Honest notes on the projects above</b></summary>
@@ -46,8 +39,18 @@ Final-year IT student at G.L. Bajaj, Greater Noida. I mostly build security and 
 
 Python, C++, Java, JavaScript. FastAPI, Flask, React and Next.js on the web side. scikit-learn, PyTorch and SHAP for ML. Three.js and Canvas for anything visual. Git, Docker basics, Railway, Vercel and GitHub Pages for shipping.
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,fastapi,flask,react,nextjs,pytorch,sklearn,threejs,git&theme=dark&perline=6" alt="Skills">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shisht04&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
+
 ## Right now
 
 Finishing my two final-year capstones (RiskSage and TripCraft) and looking for software or security roles starting 2027.
 
 Reach me at [shishttiwari00@gmail.com](mailto:shishttiwari00@gmail.com).
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="Footer wave">
