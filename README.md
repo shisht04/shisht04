@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Shisht%20Tiwari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=security%20%7C%20ML%20%7C%20browser%20games&descAlignY=58" alt="Shisht Tiwari banner">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Shisht%20Tiwari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=security%20%7C%20ML&descAlignY=58" alt="Shisht Tiwari banner">
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=620&lines=Final-year+IT+student;Security+%2B+ML+tools;Browser+games+you+can+actually+play" alt="Typing intro">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=620&lines=Final-year+IT+student;Security+%2B+ML+tools;Building+things+people+can+try" alt="Typing intro">
 </p>
 
 <img align="right" width="320" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding GIF">
@@ -52,5 +52,11 @@ Python, C++, Java, JavaScript. FastAPI, Flask, React and Next.js on the web side
 Finishing my two final-year capstones (RiskSage and TripCraft) and looking for software or security roles starting 2027.
 
 Reach me at [shishttiwari00@gmail.com](mailto:shishttiwari00@gmail.com).
+
+<p align="center">
+  <img src="https://media1.tenor.com/m/Fw7uYQNJftcAAAAC/crgif7-cristiano.gif" alt="Ronaldo siuu celebration" width="420">
+</p>
+
+<p align="center"><b>Siuuu.</b></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="Footer wave">
